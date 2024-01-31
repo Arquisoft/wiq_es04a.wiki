@@ -7,7 +7,7 @@
  - [x] Alberto Lago Conde (UO288245)
  - [x] Pablo Barrero Cruz (UO289642)
  - [x] Hugo Méndez Fernández (UO288543)
- - [x] Daniel Andina Pilos (UO287791)
+ - [x] Daniel Andina Pailos (UO287791)
 ___
 
 ## Agenda
