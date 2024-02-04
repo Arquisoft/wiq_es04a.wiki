@@ -1,4 +1,4 @@
-# ADR 01 - [Using a succesful branching model](https://nvie.com/posts/a-successful-git-branching-model/)
+# ADR 01 - Usage of [A Succesful Branching Model](https://nvie.com/posts/a-successful-git-branching-model/)
 
 ## Status
 
