@@ -7,7 +7,6 @@
 - [ ] **Proposed**
 - [ ] **Accepted** [Superseeds ## (link to subsequent ADR, remove if not applicable)]
 - [ ] **Superseded** by ##(link to subsequent ADR) 
-(Proposed | Accepted [Supersedes #] || Superseded )
 
 ## Context
 
@@ -32,6 +31,6 @@
 - **Approved by**: (link to meeting minute) 
 - **Superseded date**: 
 - **Last modified date**: 
-- **Modified date**: 
+- **Modified by**: [@username](https://www.github.com/username)
 - **Last modification**: 
 
