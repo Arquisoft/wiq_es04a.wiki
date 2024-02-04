@@ -10,7 +10,7 @@ As a development team we want our code to be always correct and deployable befor
 
 ## Decision
 
-We have decided to use [a succesful branching model](https://nvie.com/posts/a-successful-git-branching-model/).
+We have decided to use [A Succesful Branching Model](https://nvie.com/posts/a-successful-git-branching-model/).
 
 ## Consequences
  
