@@ -24,10 +24,10 @@
 
 ## Notes
 
-- **Original Author**: @uo288245
-- **Approval date**: 
+- **Original Author**: [@uo288245](https://github.com/uo288245)
+- **Approval date**: 30/01/2024
 - **Approved by**: [Meeting minute 1](https://github.com/Arquisoft/wiq_es04a/wiki/Meeting-Minute-1)
-- **Superseded date**: 
-- **Last modified date**:
-- **Modified date**: 
-- **Last modification**: 
+- **Superseded date**: N/A
+- **Last modified date**:04/02/2024
+- **Modified date**: 04/02/2024
+- **Last modification**: ADR creation
