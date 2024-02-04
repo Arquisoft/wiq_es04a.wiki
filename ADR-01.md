@@ -24,7 +24,7 @@
 
 ## Notes
 
-- **Original Author**: [@uo288245](https://github.com/uo288245)
+- **Original Author**: [Alberto Lago](https://github.com/uo288245)
 - **Approval date**: 30/01/2024
 - **Approved by**: [Meeting minute 1](https://github.com/Arquisoft/wiq_es04a/wiki/Meeting-Minute-1)
 - **Superseded date**: N/A
