@@ -7,4 +7,4 @@
 ## ADR's
 - [ADR 01](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-01-%E2%80%90-Usage-of-A-Succesful-Branching-Model) - Usage of A Succesful Branching Model
 
-[*Template*](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-00-%E2%80%90-Template)
+[*Template*](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-00-‐-Architecture-Decision-Record-Template)
