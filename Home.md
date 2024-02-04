@@ -1,5 +1,5 @@
 ## Meeting Minutes
-- [MM 01](https://github.com/Arquisoft/wiq_es04a/wiki/Meeting-Minute-1) - Lab Class 01
+- [MM 01](https://github.com/Arquisoft/wiq_es04a/wiki/Meeting-Minute-1) - Laboratory Class 01
 
 ## ADR's
 
