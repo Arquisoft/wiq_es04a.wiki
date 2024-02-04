@@ -26,6 +26,6 @@ While working on the project, we are requiring at least two revisors for each PR
 - **Approval date**: 30/01/2024
 - **Approved by**: [MM 01](https://github.com/Arquisoft/wiq_es04a/wiki/MM-01-%E2%80%90-Laboratory-Class-01)
 - **Superseded date**: N/A
-- **Last modified date**:04/02/2024
+- **Last modified date**: 04/02/2024
 - **Modified date**: 04/02/2024
 - **Last modification**: ADR creation
