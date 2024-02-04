@@ -8,19 +8,19 @@
 
 ## Context
 
-(What is forcing us to make this decision?)
+As a development team we want our code to be always correct and deployable before a release, so we need to be capable of mixing correctly every change each one of us makes on the code without losing them.
 
 ## Decision
 
-(Decision taken and its corresponding justification)
+We have decided to use [a succesful branching model](https://nvie.com/posts/a-successful-git-branching-model/).
 
 ## Consequences
-
-(What is the impact of this decision?)
+ 
+We applied this so we can achieve consitency between all team members in the git use methodology. Besides, this working method will ensure that deployments for releases flow without any problem.
 
 ## Compliance
 
-(How will we ensure compliance with this decision?)
+While working on the project, we are requiring at least two revisors for each PR. One of the mandatory tasks for them will be ensuring that this methodology is being applied correctly.
 
 ## Notes
 
