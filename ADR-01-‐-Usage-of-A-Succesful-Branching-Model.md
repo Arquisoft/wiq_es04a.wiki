@@ -24,7 +24,7 @@ While working on the project, we are requiring at least two revisors for each PR
 
 - **Original Author**: [Alberto Lago](https://github.com/uo288245)
 - **Approval date**: 30/01/2024
-- **Approved by**: [Meeting minute 1](https://github.com/Arquisoft/wiq_es04a/wiki/Meeting-Minute-1)
+- **Approved by**: [MM 01](https://github.com/Arquisoft/wiq_es04a/wiki/MM-01-%E2%80%90-Laboratory-Class-01)
 - **Superseded date**: N/A
 - **Last modified date**:04/02/2024
 - **Modified date**: 04/02/2024
