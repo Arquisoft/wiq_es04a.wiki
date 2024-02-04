@@ -14,7 +14,7 @@ ___
 - First debate about working methodologies using GIT
 
 ## Decisions Made
-- Utilization of the methodology "A successful Git branching mode"
+- Utilization of the methodology "A successful Git branching model"
 
 ## Next Tasks
 All the team members will perform the following activities:
