@@ -26,8 +26,8 @@
 
 - **Original Author**: @uo288245
 - **Approval date**: 
-- **Approved by**: (https://github.com/Arquisoft/wiq_es04a/wiki/Meeting-Minute-1)
+- **Approved by**: [Meeting minute 1](https://github.com/Arquisoft/wiq_es04a/wiki/Meeting-Minute-1)
 - **Superseded date**: 
-- **Last modified date**: 04/02/2024
+- **Last modified date**:
 - **Modified date**: 
 - **Last modification**: 
