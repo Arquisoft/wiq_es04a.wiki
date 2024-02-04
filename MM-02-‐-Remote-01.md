@@ -14,6 +14,7 @@ ___
 - Proposal of a new issue labels system.
 - Creation of the project board.
 - Elaboration of templates for the wiki items.
+- Creation of [ADR 01](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-01-%E2%80%90-Usage-of-A-Succesful-Branching-Model)
 
 ## Decisions Made
 - *N/A*
