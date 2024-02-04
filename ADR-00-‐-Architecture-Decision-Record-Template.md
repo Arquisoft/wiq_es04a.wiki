@@ -1,5 +1,3 @@
-# ADR 00 - Architecture Decision Record Template
-
 (Make sure title is meaningful itself)
 
 ## Status
