@@ -1,19 +1,20 @@
 - __Date__: 04/02/2024 - 19:45
 - __Location__: Online
 ## Participants
+ - [ ] Samuel Bustamante Larriet (UO289689)
  - [x] Pablo García-Ovies Pérez (UO265314)
+ - [ ] Mª Teresa González García (UO288347)
  - [x] Alberto Lago Conde (UO288245)
  - [x] Pablo Barrero Cruz (UO289642)
+ - [ ] Hugo Méndez Fernández (UO288543)
+ - [ ] Daniel Andina Pailos (UO287791)
 ___
 
 ## Agenda
-- First debate about working methodologies using GIT
+- 
 
 ## Decisions Made
-- Utilization of the methodology "A successful Git branching model"
+- 
 
 ## Next Tasks
-All the team members will perform the following activities:
- - Understanding the problem [requirements](https://docs.google.com/document/d/1pahOfYFY--Wi7_9bbxiKOGevB_9tOSyRm78blncgBKg/edit#heading=h.knuq2aw7zapd)
- - Installation of Docker
- - A brief investigation about a technology that may be useful for the project
+-
