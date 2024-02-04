@@ -1,5 +1,5 @@
 - __Date__: 04/02/2024 - 19:45
-- __Location__: Online
+- __Location__: Remote (Discord)
 ## Participants
  - [ ] Samuel Bustamante Larriet (UO289689)
  - [x] Pablo García-Ovies Pérez (UO265314)
@@ -11,10 +11,12 @@
 ___
 
 ## Agenda
-- 
+- Proposal of a new issue labels system.
+- Creation of the project board.
+- Elaboration of templates for the wiki items.
 
 ## Decisions Made
-- 
+- *N/A*
 
 ## Next Tasks
--
+- *N/A*
