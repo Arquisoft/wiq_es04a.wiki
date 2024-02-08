@@ -8,6 +8,8 @@
 
 As a development team we want our code to be always correct and deployable before a release, so we need to be capable of mixing correctly every change each one of us makes on the code without losing them.
 
+Having been told about this branch work methodology and [Trunk Based Development](https://trunkbaseddevelopment.com/), and given that our team is made up of a large number of members, we believe that applying a model in which more modularization takes place is a great advantage in order to ensure traceability all over the project.
+
 ## Decision
 
 We have decided to use [A Succesful Branching Model](https://nvie.com/posts/a-successful-git-branching-model/).
@@ -26,6 +28,6 @@ While working on the project, we are requiring at least two revisors for each PR
 - **Approval date**: 30/01/2024
 - **Approved by**: [MM 01](https://github.com/Arquisoft/wiq_es04a/wiki/MM-01-%E2%80%90-Laboratory-Class-01)
 - **Superseded date**: N/A
-- **Last modified date**: 04/02/2024
-- **Modified date**: 04/02/2024
-- **Last modification**: ADR creation
+- **Last modified date**: 08/02/2024
+- **Modified by**: [@PabloGOP](https://github.com/PabloGOP)
+- **Last modification**: Alternative analysis against Trunk Based Development
