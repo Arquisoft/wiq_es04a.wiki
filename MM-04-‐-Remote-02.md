@@ -20,6 +20,7 @@ ___
 - *Use PlantUML.*
 - *Correct and standardize the table format.*
 - *Incorporate explanatory text in sections featuring only tables or diagrams to enhance context and understanding.*
+- *Use the term 'database' as a convention instead of the specific system name until a decision is made.*
 ___
 
 ## Previous Tasks
