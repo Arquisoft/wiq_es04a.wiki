@@ -11,8 +11,9 @@
 ___
 
 ## Agenda
-- *Project name*
 - *How to improve documentation.*
+- *Project name*
+
 
 ## Decisions Made
 - *Provisional adoption of the application name: 'Wiki Infinite Quest'*
