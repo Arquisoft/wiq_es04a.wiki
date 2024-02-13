@@ -16,7 +16,7 @@ ___
 
 ## Decisions Made
 
-- Open an issue about problems in app deploy.
+- Open an issue about problems in app deploy. (https://github.com/Arquisoft/wiq_es04a/issues/25)
 
 ## Next Tasks
 
