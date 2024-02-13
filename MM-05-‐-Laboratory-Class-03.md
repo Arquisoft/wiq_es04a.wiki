@@ -1,5 +1,5 @@
 - **Date**: 13/02/2024 - 14:30
-- **Location**: Laboratory L15, School of Computer Engineering | Remote
+- **Location**: Laboratory L15, School of Computer Engineering
 ## Participants
  - [x] Samuel Bustamante Larriet (UO289689)
  - [ ] Pablo García-Ovies Pérez (UO265314)
