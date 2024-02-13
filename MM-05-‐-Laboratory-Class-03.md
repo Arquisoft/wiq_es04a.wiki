@@ -17,6 +17,7 @@ ___
 ## Decisions Made
 
 - Open an issue about problems in app deploy. (https://github.com/Arquisoft/wiq_es04a/issues/25)
+- Schedule a meeting at the weekend in order to make the documentation delivery.
 
 ## Next Tasks
 
