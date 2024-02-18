@@ -25,5 +25,5 @@ ___
 - [X] Review documentation
 
 ## Next Tasks
-### All team members | Name designated members:
+### All team members
 - Create self-reports
