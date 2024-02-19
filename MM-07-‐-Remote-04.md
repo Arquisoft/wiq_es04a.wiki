@@ -25,5 +25,4 @@ ___
 - [X] Create self-reports.
 
 ## Next Tasks
-### All team members
 - N/A
