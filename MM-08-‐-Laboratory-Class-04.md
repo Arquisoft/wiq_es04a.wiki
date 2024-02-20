@@ -31,7 +31,7 @@ ___
 
 ### All team members
 - Register more ADR's
-
+- Meeting 18:00-18:30 to assign the following:
 ### [Pablo Ovies](https://github.com/PabloGOP) y [Alberto](https://github.com/uo288245)
   - **TBD**
 
