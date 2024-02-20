@@ -13,6 +13,7 @@ ___
 ## Agenda
 - Features to be done regarding deliverable 2.
 - How to implement authomatic generation of questions (as user is using the app, periodically...).
+- Tasks distribution.
 
 ## Decisions Made
 - Focus on mandatory requirements for the project.
@@ -35,11 +36,11 @@ ___
 ### All team members
 - Register more ADR's
 
-### [Pablo Ovies](https://github.com/PabloGOP) y [Alberto](https://github.com/uo288245)
-  - **TBD**
+### [Pablo Ovies](https://github.com/PabloGOP), [Teresa](https://github.com/uo288347) and [Hugo](https://github.com/uo288543)
+  - **Question Generation**
 
-### [Pablo Barrero](https://github.com/PBC003), [Daniel Andina](https://github.com/and1na) y [Hugo](https://github.com/uo288543)
-  - **TBD**
+### [Alberto](https://github.com/uo288245), [Daniel Andina](https://github.com/and1na) and [Samuel](https://github.com/uo289689)
+  - **Users Management**
 
-### [Teresa](https://github.com/uo288347) y [Samuel](https://github.com/uo289689)
-  - **TBD**
+### [Pablo Barrero](https://github.com/PBC003), [Pablo Ovies](https://github.com/PabloGOP) and [Alberto](https://github.com/uo288245)
+  - **Webapp**
