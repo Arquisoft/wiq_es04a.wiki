@@ -12,5 +12,7 @@
 
 ## ADR's
 - [ADR 01](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-01-%E2%80%90-Usage-of-A-Succesful-Branching-Model) - Usage of A Succesful Branching Model
+- [ADR 02](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-02-%E2%80%90-Microservices-Architecture) - Microservices Architecture
+- [ADR 03](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-03-%E2%80%90-Frontend-in-React) - Frontend in React
 
 [*Template*](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-00-‐-Architecture-Decision-Record-Template)
