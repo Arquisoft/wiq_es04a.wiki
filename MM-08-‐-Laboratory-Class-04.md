@@ -21,17 +21,22 @@ ___
   - Question generation.
   - Webapp interface.
 - Testing of each module will be initially performed by its developers for ease of use.
+
 ___
 
 ## Previous Tasks
 *N/A*
 
 ## Next Tasks
-- [Pablo Ovies](https://github.com/PabloGOP) y [Alberto](https://github.com/uo288245):
+
+### All team members
+- Register more ADR's
+
+### [Pablo Ovies](https://github.com/PabloGOP) y [Alberto](https://github.com/uo288245)
   - **TBD**
 
-- [Pablo Barrero](https://github.com/PBC003), [Daniel Andina](https://github.com/and1na) y [Hugo](https://github.com/uo288543):
+### [Pablo Barrero](https://github.com/PBC003), [Daniel Andina](https://github.com/and1na) y [Hugo](https://github.com/uo288543)
   - **TBD**
 
-- [Teresa](https://github.com/uo288347) y [Samuel](https://github.com/uo289689):
+### [Teresa](https://github.com/uo288347) y [Samuel](https://github.com/uo289689)
   - **TBD**
