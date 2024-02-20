@@ -16,7 +16,7 @@ ___
 
 
 ## Decisions Made
-- Provisional adoption of the application name: 'Wiki Infinite Quest'.
+- Provisional adoption of the application name: 'Wikidata Infinite Quest'.
 - Use PlantUML.
 - Correct and standardize the table format.
 - Incorporate explanatory text in sections featuring only tables or diagrams to enhance context and understanding.
