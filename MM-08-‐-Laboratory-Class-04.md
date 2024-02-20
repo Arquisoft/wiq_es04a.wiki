@@ -16,11 +16,14 @@ ___
 
 ## Decisions Made
 - Focus on mandatory requirements for the project.
+- Keep same work groups.
 - Work assigned to each member based on services:
   - Users' management.
   - Question generation.
   - Webapp interface.
 - Testing of each module will be initially performed by its developers for ease of use.
+- Create a general Issue to track different changes relating documentation improvements after first deliverable.
+- Distribute testing so every group keeps in touch with the work performed by every other.
 
 ___
 
@@ -31,7 +34,7 @@ ___
 
 ### All team members
 - Register more ADR's
-- Meeting 18:00-18:30 to assign the following:
+
 ### [Pablo Ovies](https://github.com/PabloGOP) y [Alberto](https://github.com/uo288245)
   - **TBD**
 
