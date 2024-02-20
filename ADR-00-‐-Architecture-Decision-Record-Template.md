@@ -16,7 +16,13 @@
 
 ## Consequences
 
-(What is the impact of this decision?)
+- **Benefits**:
+  - Benef1: Explanation.
+  - Benef2: ...
+
+- **Trade-offs**:
+  - Challenge 1: Explanation.
+  - Challenge 2: ...
 
 ## Compliance
 
