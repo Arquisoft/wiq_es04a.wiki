@@ -1,5 +1,5 @@
-- **Date**: 20/02/2024 - 13:00
-- **Location**: Laboratory L15, School of Computer Engineering
+- **Date**: 20/02/2024 - 13:00 & 18:00
+- **Location**: Laboratory L15, School of Computer Engineering & Remote
 ## Participants
  - [x] Samuel Bustamante Larriet (UO289689)
  - [x] Pablo García-Ovies Pérez (UO265314)
@@ -25,6 +25,7 @@ ___
 - Testing of each module will be initially performed by its developers for ease of use.
 - Create a general Issue to track different changes relating documentation improvements after first deliverable.
 - Distribute testing so every group keeps in touch with the work performed by every other.
+- Usage of NodeJS as server technology for question-generation service.
 
 ___
 
