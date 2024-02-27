@@ -11,13 +11,12 @@
 ___
 
 ## Agenda
-- *Discussed item 1*
-- *Discussed item 2*
-- ...
+- Discuss the work done during the week
+- Discuss about general topics of the questions that will be automatically created.
 
 ## Decisions Made
-- *Decision 1 [link to ADR if exists]*
-- ...
+- Now everyone will be encharged of the frontend part of the application.
+- 
 ___
 
 ## Previous Tasks
