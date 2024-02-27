@@ -1,4 +1,4 @@
-- **Date**: 27/02/2024 - 14:00
+- **Date**: 27/02/2024 - 14:00 & 19:30
 - **Location**: Laboratory L15, School of Computer Engineering & Remote
 ## Participants
  - [x] Samuel Bustamante Larriet (UO289689)
