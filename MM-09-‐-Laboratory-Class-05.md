@@ -2,7 +2,7 @@
 - **Location**: Laboratory L15, School of Computer Engineering & Remote
 ## Participants
  - [x] Samuel Bustamante Larriet (UO289689)
- - [x] Pablo García-Ovies Pérez (UO265314)
+ - [x] Pablo García-Ovies Pérez (UO265314) | Only remote
  - [x] Mª Teresa González García (UO288347)
  - [x] Alberto Lago Conde (UO288245)
  - [x] Pablo Barrero Cruz (UO289642)
@@ -21,7 +21,7 @@ ___
 ___
 
 ## Previous Tasks
-*(Copy from last meeting minute and check if completed. If not, explain why and address them to the Next Tasks list too)*
+
 - [X] Register more ADR's
 - [X] [Pablo Ovies](https://github.com/PabloGOP), [Teresa](https://github.com/uo288347) and [Hugo](https://github.com/uo288543) **Question Generation**
 - [X] [Alberto](https://github.com/uo288245), [Daniel Andina](https://github.com/and1na) and [Samuel](https://github.com/uo289689) **Users Management**
