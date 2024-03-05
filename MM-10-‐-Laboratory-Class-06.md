@@ -2,7 +2,7 @@
 - **Location**: Laboratory L15, School of Computer Engineering 
 ## Participants
  - [x] Samuel Bustamante Larriet (UO289689)
- - [] Pablo García-Ovies Pérez (UO265314)
+ - [ ] Pablo García-Ovies Pérez (UO265314)
  - [x] Mª Teresa González García (UO288347)
  - [x] Alberto Lago Conde (UO288245)
  - [x] Pablo Barrero Cruz (UO289642)
