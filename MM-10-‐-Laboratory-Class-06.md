@@ -14,3 +14,5 @@ ___
 ### All team members:
 - Merge all the branches into develop branch
 - Modify ADR of usage of MongoDB justifing it better
+- Deploy the system before weekend
+- Investigate about sonarcloud 
