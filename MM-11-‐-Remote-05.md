@@ -19,7 +19,7 @@ ___
 ## Previous Tasks
 - [x] Merge all the branches into develop branch
 - [x] Modify ADR of usage of MongoDB justifing it better
-- [] Deploy the system before weekend
+- [ ] Deploy the system before weekend
 - [x] Investigate about sonarcloud 
 
 ## Next Tasks
