@@ -38,5 +38,5 @@ Once implemented, it won't be an option to switch to something else.
 - **Superseded date**: N/A
 - **Last modified date**: 07/03/2024
 - **Modified by**: [Alberto Lago](https://github.com/uo288245)
-- **Last modification**: N/A
+- **Last modification**: Adding group functionality
 
