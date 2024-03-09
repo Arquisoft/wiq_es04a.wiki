@@ -14,6 +14,7 @@ ___
 - Solved some database problems we were having.
 - When solved the errors, we integrated every branch to test the actual prototype and make the release together.
 - Proposed a change in the git branching model for the next delivery because of the new working flow that has appeared.
+- Note: Don't use localhost for the IPs in the project.
 ___
 
 ## Previous Tasks
