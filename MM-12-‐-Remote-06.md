@@ -11,16 +11,16 @@
 ___
 
 ## Agenda and decisions made
-- Solved some database problems we were having
-- When solved the errors, we integrated every branch to test the actual prototype
+- Solved some database problems we were having.
+- When solved the errors, we integrated every branch to test the actual prototype and make the release together.
 - Proposed a change in the git branching model for the next delivery because of the new working flow that has appeared.
 ___
 
 ## Previous Tasks
-- [X] Deploy the system
-- [X] Research about test and sonarcloud
-- [ ] Implement improvements to the webapp for deployment
-- [X] Fix database for deployment
+- [X] Deploy the system.
+- [X] Research about test and sonarcloud.
+- [ ] Implement improvements to the webapp for deployment.
+- [X] Fix database for deployment.
 
 ## Next Tasks
 ### All team members:
