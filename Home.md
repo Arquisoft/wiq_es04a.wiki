@@ -22,7 +22,7 @@
 - [ADR 03](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-03-%E2%80%90-Frontend-in-React) - Frontend in React
 - [ADR 04](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-04-%E2%80%90-Users-and-Groups-with-MariaDB) - User and Groups with MariaDB
 - [ADR 05](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-05-%E2%80%90-Question-generation-in-Node.js) - Question Generation In Node.js
-- [ADR 06](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-06-%E2%80%90-Usage-of-MongoDB-for-questions-database) - MongoDB for questions database
+- [ADR 06](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-06-‐-MongoDB-for-questions-database) - MongoDB for questions database
 - [ADR 07](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-07-‐-Usage-of-Trunk-Based-Development) - Trunk Based Development
 
 [*Template*](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-00-‐-Architecture-Decision-Record-Template)
