@@ -1,8 +1,8 @@
 ## Status
 
 - [ ] **Proposed**
-- [X] **Accepted**
-- [ ] **Superseded**
+- [ ] **Accepted**
+- [X] **Superseded** - by [ADR 07](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-07-‐-Usage-of-Trunk-Based-Development)
 
 ## Context
 
@@ -27,7 +27,9 @@ While working on the project, we are requiring at least two revisors for each PR
 - **Original Author**: [Alberto Lago](https://github.com/uo288245)
 - **Approval date**: 30/01/2024
 - **Approved by**: [MM 01](https://github.com/Arquisoft/wiq_es04a/wiki/MM-01-%E2%80%90-Laboratory-Class-01)
-- **Superseded date**: N/A
-- **Last modified date**: 08/02/2024
+- **Superseded date**: 09/03/2024
+- **Last modified date**: 09/03/2024
 - **Modified by**: [@PabloGOP](https://github.com/PabloGOP)
-- **Last modification**: Alternative analysis against Trunk Based Development
+- **Last modification**:
+  - **09/03/2024** - Superseded 
+  - **08/02/2024** - Alternative analysis against Trunk Based Development
