@@ -1,4 +1,4 @@
-- **Date**: 09/03/2024 - 17:00 to 21:05
+- **Date**: 09/03/2024 - 17:00 to 18:20
 - **Location**: Remote
 ## Participants
  - [x] Samuel Bustamante Larriet (UO289689)
