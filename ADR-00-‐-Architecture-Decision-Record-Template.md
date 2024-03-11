@@ -31,7 +31,7 @@
 ## Notes
 
 - **Original Author**: [@username](https://www.github.com/username)
-- **Approval date**: 
+- **Approval date**: DD/MM/AAAA
 - **Approved by**: (link to meeting minute) 
 - **Superseded date**: 
 - **Last modified date**: 
