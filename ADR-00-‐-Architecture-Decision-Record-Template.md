@@ -33,8 +33,8 @@
 - **Original Author**: [@username](https://www.github.com/username)
 - **Approval date**: DD/MM/AAAA
 - **Approved by**: (link to meeting minute) 
-- **Superseded date**: 
-- **Last modified date**: 
-- **Modified by**: [@username](https://www.github.com/username)
-- **Last modification**: 
+- **Superseded date**: *N/A*
+- **Last modified date**: *N/A*
+- **Modified by**: *N/A*
+- **Last modification**: *N/A*
 
