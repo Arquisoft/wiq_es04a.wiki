@@ -32,8 +32,8 @@ From now on, we will be using [Trunk Based Development](https://trunkbaseddevelo
 - **Original Author**: [@PabloGOP](https://www.github.com/PabloGOP)
 - **Approval date**: 09/03/2024
 - **Approved by**: [MM 12](https://github.com/Arquisoft/wiq_es04a/wiki/MM-12-‐-Remote-06)
-- **Superseded date**: 
-- **Last modified date**: 
-- **Modified by**: 
-- **Last modification**: 
+- **Superseded date**: *N/A*
+- **Last modified date**: *N/A*
+- **Modified by**: *N/A*
+- **Last modification**: *N/A*
 
