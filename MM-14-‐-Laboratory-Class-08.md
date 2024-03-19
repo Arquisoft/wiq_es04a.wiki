@@ -27,6 +27,4 @@ ___
 
 ## Next Tasks
 ### All team members:
-- Decide API.
-- 
-- 
+- Decide API resources and methods.
