@@ -18,6 +18,7 @@ ___
 
 ## Decisions Made
 - Prioritize testing implementation
+- Use of more tables for the user service and statistics
 
 ___
 
