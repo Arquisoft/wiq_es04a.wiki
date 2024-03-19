@@ -11,12 +11,13 @@
 ___
 
 ## Agenda
+- Lecture on API development
+- Lecture on e2e testing
 - Language issue in Wikidata queries
 - Security warnings given by GitHub related to authentication process
-- ...
 
 ## Decisions Made
-*N/A*
+- Prioritize testing implementation
 
 ___
 
@@ -27,4 +28,5 @@ ___
 
 ## Next Tasks
 ### All team members:
-- Decide API resources and methods.
+- Decide API resources and methods
+- Start testing each of us our implemented functionality
