@@ -13,8 +13,7 @@ ___
 ## Agenda
 - Lecture on API development
 - Lecture on e2e testing
-- Language issue in Wikidata queries
-- Security warnings given by GitHub related to authentication process
+- Lecture on TDD testing
 
 ## Decisions Made
 - Prioritize testing implementation
