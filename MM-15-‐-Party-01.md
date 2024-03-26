@@ -5,7 +5,7 @@
  - [x] Pablo García-Ovies Pérez (UO265314)
  - [x] Mª Teresa González García (UO288347)
  - [x] Alberto Lago Conde (UO288245)
- - [x] Pablo Barrero Cruz (UO289642)
+ - [ ] Pablo Barrero Cruz (UO289642)
  - [x] Hugo Méndez Fernández (UO288543)
  - [x] Daniel Andina Pailos (UO287791)
  - [X] Lucas Vega
@@ -15,17 +15,18 @@ ___
 
 
 ## Agenda
-- We established a new meeting for the next week.
+- Establish a new meeting for the next week.
 
 ## Decisions Made
-- ...
+- We decided to meet on monday or tuesday.
+- We also decided to enjoy the night till we were really tired.
 ___
 
 ## Previous Tasks
-- ...
+- N/A
 
 ## Next Tasks
-- ...
+- Dance and drink.
 
 ### Name designated members:
-- ...
+- Everyone.
