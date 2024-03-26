@@ -21,6 +21,7 @@ ___
 - Question generation in every language available
 - Internationalization only in webapp
 - Increase in the minimum amount of questions in the database
+- Do not delete questions under a stablished threashold
 
 ___
 
