@@ -18,6 +18,9 @@ ___
 ## Decisions Made
 - Prioritize testing implementation
 - Start APIs documentation
+- Question generation in every language available
+- Internationalization only in webapp
+- Increase in the minimum amount of questions in the database
 
 ___
 
