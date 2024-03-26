@@ -9,10 +9,10 @@
  - [x] Hugo Méndez Fernández (UO288543)
  - [x] Daniel Andina Pailos (UO287791)
  - [X] Lucas Vega
-___
 
 <img src="https://github.com/Arquisoft/wiq_es04a/assets/145291757/34ff3876-8ba4-4f2d-8aa4-d754702584ad" width="50%"/> 
 
+___
 
 ## Agenda
 - Establish a new meeting for the next week.
