@@ -28,8 +28,11 @@ ___
 - Daniel: Home & Homepage
 - Hugo: MultiplayerRoom
 - Teresa: Game (also e2e Game tests)
-- Samuel: Statistics (he weill prioritie user history development)
+- Samuel: Statistics (he weill prioritize user history development)
 - Pablo B.: Instructions & ParticleBg
 - Pablo O.: NavBar & Footer
 
 There are also more pages whose testing could be done by anyone.
+
+### Documentation:
+Each one will finish the documentation points done in the first deliverable.
