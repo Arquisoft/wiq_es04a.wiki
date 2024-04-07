@@ -27,5 +27,5 @@ ___
 
 ## Next Tasks
 ### All team members:
-- Work on TDD testing
+- Work on unit testing
 - Work on integration testing
