@@ -31,5 +31,6 @@
 - [ADR 06](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-06-‐-MongoDB-for-questions-database) - MongoDB for questions database
 - [ADR 07](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-07-‐-Usage-of-Trunk-Based-Development) - Trunk Based Development
 - [ADR 08](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-08-‐-Questions-Database-Functioning) - Questions Database Functioning
+- [ADR 09](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-09-%E2%80%90-Multiplayer-technology) - Multiplayer service technology
 
 [*Template*](https://github.com/Arquisoft/wiq_es04a/wiki/ADR-00-‐-Architecture-Decision-Record-Template)
