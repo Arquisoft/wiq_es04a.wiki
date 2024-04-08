@@ -19,6 +19,4 @@ ___
 - Bugfixing
 ___
 
-## Next Tasks
-### All team members:
 
