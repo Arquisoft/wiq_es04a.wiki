@@ -5,7 +5,7 @@
  - [x] Pablo García-Ovies Pérez (UO265314)
  - [x] Mª Teresa González García (UO288347)
  - [x] Alberto Lago Conde (UO288245)
- - [ ] Pablo Barrero Cruz (UO289642)
+ - [X] Pablo Barrero Cruz (UO289642)
  - [x] Hugo Méndez Fernández (UO288543)
  - [ ] Daniel Andina Pailos (UO287791)
 ___
