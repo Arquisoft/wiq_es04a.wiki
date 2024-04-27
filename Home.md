@@ -20,6 +20,7 @@
 - [MM 19](https://github.com/Arquisoft/wiq_es04a/wiki/MM-19-%E2%80%90-Remote-10) - Remote 10
 - [MM 20](https://github.com/Arquisoft/wiq_es04a/wiki/MM-20-%E2%80%90-Laboratory-Class-10) - Laboratory Class 10
 - [MM 21](https://github.com/Arquisoft/wiq_es04a/wiki/MM-21-%E2%80%90-Laboratory-Class-11) - Laboratory Class 11
+- [MM 22](https://github.com/Arquisoft/wiq_es04a/wiki/MM-22-%E2%80%90-Remote-11) - Remote 11
 
 
 [*Template*](https://github.com/Arquisoft/wiq_es04a/wiki/MM-00-%E2%80%90-Laboratory-Class-%23%23-%7C-Remote-Meeting-%23%23)
