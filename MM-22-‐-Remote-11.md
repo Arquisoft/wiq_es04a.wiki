@@ -22,3 +22,7 @@ ___
 - Filter questions
 - Fix layout  details
 - Finish presentation
+
+### Pablo
+- Last details of question service
+- Repare room view (chat is being ruined due to my last update)
