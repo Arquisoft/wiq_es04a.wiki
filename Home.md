@@ -13,7 +13,6 @@
 - [MM 12](https://github.com/Arquisoft/wiq_es04a/wiki/MM-12-%E2%80%90-Remote-06) - Remote 06
 - [MM 13](https://github.com/Arquisoft/wiq_es04a/wiki/MM-13-%E2%80%90-Remote-07) - Remote 07
 - [MM 14](https://github.com/Arquisoft/wiq_es04a/wiki/MM-14-%E2%80%90-Laboratory-Class-08) - Laboratory Class 08
-- [MM 15](https://github.com/Arquisoft/wiq_es04a/wiki/MM-15-%E2%80%90-Party-01) - Party 01
 - [MM 16](https://github.com/Arquisoft/wiq_es04a/wiki/MM-16-%E2%80%90-Remote-08) - Remote 08
 - [MM 17](https://github.com/Arquisoft/wiq_es04a/wiki/MM-17-%E2%80%90-Laboratory-Class-09) - Laboratory Class 09
 - [MM 18](https://github.com/Arquisoft/wiq_es04a/wiki/MM-18-%E2%80%90-Remote-09) - Remote 09
